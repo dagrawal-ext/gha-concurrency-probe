@@ -13,7 +13,7 @@ jobs:
     environment: probe          # required reviewer
     concurrency:
       group: probe-qa
-      cancel-in-progress: true
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     steps:
-      - run: echo "started ${{ inputs.label }} at $(date -u +%H:%M:%S)"; sleep 300; echo "finished at $(date -u +%H:%M:%S)"
+      - run: echo "started ${{ inputs.label }} at $(date -u +%H:%M:%S)"; sleep 90; echo "finished at $(date -u +%H:%M:%S)"
